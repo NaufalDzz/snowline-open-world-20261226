@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-world.jpg", "query": "?shot=cover&seed=1" },
+  { "name": "2-onfoot-landmark.jpg", "query": "?shot=onfoot&seed=1" },
+  { "name": "3-topographic-map.jpg", "query": "?shot=atlas&seed=1" },
+  { "name": "4-outpost-debrief.jpg", "query": "?shot=outpost&seed=1" }
+]

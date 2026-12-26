@@ -1,0 +1,28 @@
+:root{--p:#f6f1e4;--pd:#ebe3cf;--pg:#f6f1e4f0;--ink:#172634;--mut:#4b5d6d;--sg:#101c28b8;--red:#d93d26;--red2:#f25c43;
+--gld:#d98e22;--gld2:#f2b749;--tl:#178691;--tl2:#2fb6c4;--ice:#d6f2ff;--w:#fffdf8;--bl:#fff9ec4d;--bi:#1726342e;
+--sh:0 10px 26px #0a142047;--f:'Avenir Next','Segoe UI',Arial,sans-serif;--d:'Futura','Avenir Next',sans-serif}
+*{box-sizing:border-box;user-select:none}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#23384d;color:var(--ink);font-family:var(--f)}
+#game-root,#viewport-canvas,#ui-layer{position:fixed;inset:0;width:100%;height:100%}
+#viewport-canvas{display:block}
+#ui-layer{pointer-events:none;z-index:10;overflow:hidden}
+.interactive{pointer-events:auto}
+.hidden{display:none!important}
+.tabular{font-variant-numeric:tabular-nums}
+.row8{display:flex;gap:8px}
+.fx{display:flex;justify-content:space-between;align-items:center}
+.f1{flex:1}
+.f14{flex:1.4}
+.card{background:var(--pg);border:2px solid var(--w);box-shadow:var(--sh)}
+.pill,.kbd{display:inline-flex;align-items:center}
+.pill{padding:3px 9px;border-radius:999px;font:700 11px var(--f);letter-spacing:.06em;text-transform:uppercase;color:var(--w)}
+.p-red,.btn.pri{background:var(--red);color:var(--w)}
+.p-gld{background:var(--gld)}
+.p-tl{background:var(--tl)}
+.btn{border:1px solid var(--bi);border-radius:8px;background:var(--p);color:var(--ink);font:700 12px var(--f);padding:7px 12px;cursor:pointer}
+.btn:hover{background:var(--w)}
+.btn.pri{border-color:transparent}
+.bsm{padding:4px 8px;font-size:10.5px}
+.kbd{justify-content:center;min-width:19px;height:19px;padding:0 5px;border-radius:4px;
+  background:#fffcf52e;border:1px solid #fffcf55c;font:800 10px var(--f)}
+.kbd.dk{background:#1726341a;border-color:#17263442;color:var(--ink)}

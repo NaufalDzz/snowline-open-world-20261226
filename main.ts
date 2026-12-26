@@ -1,16 +1,9 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// SNOWLINE — 3D Sunlit Alpine Open-World Winter Courier Game (Node 22, standard library only).
+// Copies game/ and screenshots/ beside this file into MAKEFUN_OUTPUT_DIR (default /output)
+// and emits canonical /output/dossier.json using the unmodified vendored makefun-game.ts library.
 //
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
-//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Play locally: `node serve.ts` -> http://localhost:8080 (or ?autostart=1)
+// Build dossier: `mkdir -p /tmp/snow_out && MAKEFUN_OUTPUT_DIR=/tmp/snow_out node main.ts`
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
@@ -21,6 +14,15 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const requiredGameFiles = ['index.html', join('vendor', 'three.module.min.js')];
+
+for (const rel of requiredGameFiles) {
+  const full = join(here, 'game', rel);
+  if (!existsSync(full)) {
+    console.error(`main.ts: required SNOWLINE file missing: game/${rel}`);
+    process.exit(1);
+  }
+}
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });

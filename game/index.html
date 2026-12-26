@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SNOWLINE — Alpine Open-World Courier</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles/theme-alpine-parchment.css">
+<link rel="stylesheet" href="./styles/hud-horizon-minimal.css">
+<link rel="stylesheet" href="./styles/atlas-and-outpost.css">
+</head>
+<body>
+<div id="game-root">
+<canvas id="viewport-canvas"></canvas>
+<div id="ui-layer">
+<div id="hud-layer"></div>
+<div id="minimap-dock" class="minimap-dock interactive hidden">
+<canvas id="minimap-canvas" class="minimap-canvas"></canvas>
+<div class="minimap-foot tabular"><span>LAGO BASIN</span><span>[M] ATLAS</span></div>
+</div>
+<div id="onfoot-layer"></div>
+<div id="atlas-layer"></div>
+<div id="outpost-layer"></div>
+<div id="title-layer"></div>
+<div id="toast-layer"></div>
+</div>
+</div>
+<script type="module" src="./src/core/main.js"></script>
+</body>
+</html>

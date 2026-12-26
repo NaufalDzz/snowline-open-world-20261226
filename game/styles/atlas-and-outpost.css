@@ -1,0 +1,37 @@
+.at,.at-b,.op,.to{position:absolute}
+.at{inset:0;display:grid;grid-template-columns:1.85fr 1fr;gap:14px;padding:16px;border:0;border-radius:0;background:var(--p)}
+.at-m{position:relative;border-radius:10px;overflow:hidden;border:2px solid var(--bi);background:#e7dfc8}
+.at-c,.tel-c{display:block;width:100%}
+.at-c{height:100%}
+.at-b,.at-f,.at-s,.tel{border-radius:8px}
+.at-b{top:12px;left:12px;display:flex;align-items:center;gap:8px;padding:6px 12px;
+  background:var(--pg);border:1.5px solid var(--bi);font:900 12px var(--f)}
+.at-l,.op,.uc,.to{display:flex;flex-direction:column;justify-content:space-between}
+.at-l{gap:10px;padding:4px}
+.at-l h2,.op h2{margin:0;font:900 21px var(--d);letter-spacing:.06em}
+.at-f{margin-top:6px;padding:8px 10px;background:#dff3fc;border:1.5px solid #49b2e6;font:800 12px var(--f);color:#0e4c6b}
+.at-g,.at-leg{display:grid;grid-template-columns:1fr 1fr}
+.at-g{gap:7px}
+.at-s,.tel{padding:8px 10px;border:1px solid var(--bi);background:var(--pd)}
+.tel{background:var(--w)}
+.at-s strong{display:block;font:900 22px/1.05 var(--f);color:var(--ink)}
+.at-s span,.uc span,.tel-h{font:800 10.5px var(--f);color:#3a4c5c}
+.at-leg{gap:5px 10px;font:700 11px var(--f);color:var(--mut)}
+.ld{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.op{top:16px;right:18px;bottom:16px;width:458px;padding:16px 18px;border-radius:13px}
+.rk{width:54px;height:54px;border-radius:10px;background:var(--gld);color:var(--w);flex-shrink:0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;font:900 24px/1 var(--d)}
+.rk small{font-size:9px;letter-spacing:.1em}
+.op-sub{margin:3px 0 0;font:800 12px var(--f);color:var(--tl)}
+.tel-h{margin-bottom:4px}
+.tel-c{height:152px}
+.ug{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.uc{padding:9px;border-radius:9px;background:var(--w);border:2px solid var(--bi);text-align:left;cursor:pointer;font-family:var(--f)}
+.uc .kbd{align-self:flex-start}
+.uc.own{background:#e4f6f1;border-color:var(--tl)}
+.uc strong{display:block;font:900 11.5px var(--f);margin:4px 0 2px}
+.up{margin-top:6px;font:900 11px var(--f);color:var(--red)}
+.to{inset:0;padding:34px 40px;color:var(--w);background:linear-gradient(90deg,#0e1926b8,#0e19263d 55%,transparent)}
+.to h1{margin:0;font:900 58px/1 var(--d);letter-spacing:.16em}
+.to p{max-width:470px;margin:12px 0 20px;font:14px/1.5 var(--f)}
+.tbar{display:flex;flex-wrap:wrap;gap:10px;font:700 11.5px var(--f)}
